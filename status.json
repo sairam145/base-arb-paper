@@ -1,9 +1,9 @@
 {
- "total_checks": 23446,
+ "total_checks": 23552,
  "total_wins": 5,
  "coins": {
   "USDC": {
-   "checks": 23446,
+   "checks": 23552,
    "wins": 5,
    "best_ever_usd": 26.6698,
    "pools": [
@@ -12,12 +12,12 @@
     "uni_1%",
     "aero"
    ],
-   "best_this_run_usd": -0.0872,
-   "best_route": "0.1 ETH uni_0.05% -> uni_1%",
-   "last_usd": -0.4132
+   "best_this_run_usd": -0.1204,
+   "best_route": "0.1 ETH aero -> uni_0.05%",
+   "last_usd": -0.1669
   },
   "cbETH": {
-   "checks": 23446,
+   "checks": 23552,
    "wins": 0,
    "best_ever_usd": -0.2263,
    "pools": [
@@ -26,12 +26,12 @@
     "uni_1%",
     "aero"
    ],
-   "best_this_run_usd": -0.7543,
+   "best_this_run_usd": -0.9194,
    "best_route": "0.1 ETH uni_0.05% -> aero",
-   "last_usd": -0.8073
+   "last_usd": -0.939
   },
   "cbBTC": {
-   "checks": 23446,
+   "checks": 23552,
    "wins": 0,
    "best_ever_usd": -0.0763,
    "pools": [
@@ -40,12 +40,12 @@
     "uni_1%",
     "aero"
    ],
-   "best_this_run_usd": -0.1215,
-   "best_route": "0.1 ETH uni_0.05% -> uni_0.3%",
-   "last_usd": -0.1856
+   "best_this_run_usd": -0.1374,
+   "best_route": "0.1 ETH uni_0.3% -> uni_0.05%",
+   "last_usd": -0.4723
   },
   "AERO": {
-   "checks": 23446,
+   "checks": 23552,
    "wins": 0,
    "best_ever_usd": -0.2313,
    "pools": [
@@ -54,12 +54,12 @@
     "uni_1%",
     "aero"
    ],
-   "best_this_run_usd": -0.9044,
-   "best_route": "0.1 ETH uni_0.3% -> aero",
-   "last_usd": -0.9058
+   "best_this_run_usd": -0.7792,
+   "best_route": "0.1 ETH aero -> uni_0.3%",
+   "last_usd": -1.059
   },
   "DEGEN": {
-   "checks": 23446,
+   "checks": 23552,
    "wins": 0,
    "best_ever_usd": -0.5375,
    "pools": [
@@ -68,12 +68,12 @@
     "uni_1%",
     "aero"
    ],
-   "best_this_run_usd": -4.3737,
-   "best_route": "0.1 ETH aero -> uni_0.3%",
-   "last_usd": -4.7589
+   "best_this_run_usd": -5.1021,
+   "best_route": "0.1 ETH uni_0.3% -> aero",
+   "last_usd": -5.1528
   },
   "BRETT": {
-   "checks": 23446,
+   "checks": 23552,
    "wins": 0,
    "best_ever_usd": -1.0038,
    "pools": [
@@ -82,12 +82,12 @@
     "uni_1%",
     "aero"
    ],
-   "best_this_run_usd": -1.7944,
-   "best_route": "0.1 ETH uni_0.3% -> uni_1%",
-   "last_usd": -2.2569
+   "best_this_run_usd": -1.306,
+   "best_route": "0.1 ETH uni_1% -> uni_0.3%",
+   "last_usd": -1.4162
   },
   "VIRTUAL": {
-   "checks": 23446,
+   "checks": 23552,
    "wins": 0,
    "best_ever_usd": -0.1185,
    "pools": [
@@ -96,12 +96,12 @@
     "uni_1%",
     "aero"
    ],
-   "best_this_run_usd": -0.2101,
-   "best_route": "0.1 ETH uni_0.05% -> uni_0.3%",
-   "last_usd": -0.3283
+   "best_this_run_usd": -0.2023,
+   "best_route": "0.1 ETH uni_0.3% -> uni_0.05%",
+   "last_usd": -0.5773
   },
   "TOSHI": {
-   "checks": 23446,
+   "checks": 23552,
    "wins": 0,
    "best_ever_usd": -0.2827,
    "pools": [
@@ -110,16 +110,16 @@
     "uni_1%",
     "aero"
    ],
-   "best_this_run_usd": -0.9474,
-   "best_route": "0.1 ETH uni_0.3% -> uni_1%",
-   "last_usd": -0.988
+   "best_this_run_usd": -0.9538,
+   "best_route": "0.1 ETH uni_1% -> uni_0.3%",
+   "last_usd": -1.3839
   }
  },
- "run_started_utc": "2026-12-06T02:52:27+00:00",
+ "run_started_utc": "2026-12-06T11:08:53+00:00",
  "checks_this_run": 106,
  "wins_this_run": 0,
  "interval_sec": 30.0,
- "eth_usd": 1398.19,
- "last_check_utc": "2026-12-06T03:46:17+00:00",
- "last_block": 66692005
+ "eth_usd": 1400.98,
+ "last_check_utc": "2026-12-06T12:02:46+00:00",
+ "last_block": 66840951
 }
